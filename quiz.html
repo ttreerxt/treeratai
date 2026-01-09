@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบ Generative AI Landscape</title>
+    <link rel="stylesheet" href="quiz.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <div class="container">
+        <header>
+            <h1>Generative AI Quiz</h1>
+            <p>ทดสอบความรู้ของคุณเกี่ยวกับโลกแห่ง AI อัจฉริยะ (40 ข้อ)</p>
+            <a href="index.html" class="btn-home"><i class="fa-solid fa-house"></i> กลับหน้าหลัก</a>
+        </header>
+
+        <div id="quiz-box" class="quiz-container">
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div id="question" class="question-text">Question goes here?</div>
+            <div id="options" class="options-grid">
+                <!-- Javascript will insert options here -->
+            </div>
+            <div id="explanation" class="explanation"></div>
+            <div style="text-align: right; margin-top: 1.5rem;">
+                <button id="next-btn" class="btn-home" style="display: none;">ถัดไป</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="result-section">
+            <h2>คะแนนของคุณ</h2>
+            <div id="final-score" class="result-score">0 / 40</div>
+            <p id="result-message" style="font-size: 1.2rem; margin-bottom: 2rem;">Message</p>
+            <a href="quiz.html" class="btn-restart">ทำใหม่</a>
+            <a href="index.html" class="btn-home">กลับหน้าหลัก</a>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+
+</html>
